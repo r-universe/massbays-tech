@@ -11,3 +11,6 @@
 [submodule "MassWateRdash"]
 	path = MassWateRdash
 	url = https://github.com/massbays-tech/MassWateRdash
+[submodule "wqformat"]
+	path = wqformat
+	url = https://github.com/massbays-tech/wqformat
